@@ -1,0 +1,26 @@
+#Declarer dabs query les operations de consultations
+type Query {
+    getAllCustomers : [Customer]
+    getCustomerById(id: Int) : Customer
+}
+#Declarer dans mutation les operations d'ajouts de suppression
+type Mutation{
+    saveNewCustomer(customerDTO: CustomerDTO) : Customer
+}
+
+type Customer {
+    id : Int
+    firstName : String
+    lastName : String
+    email : String
+    address : String
+    phone : String
+}
+input CustomerDTO {
+    firstName : String
+    lastName : String
+    email : String
+    address : String
+    phone : String
+}
+
